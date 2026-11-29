@@ -661,5 +661,37 @@
       "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00045654/00045654.mp4"
     ],
     "status": "实际取得或沿用单件；以资产记录权利及状态为准"
+  },
+  {
+    "site_name": "Open Beelden",
+    "website": "https://www.openbeelden.nl/",
+    "search": "https://www.openbeelden.nl/media",
+    "source_items": [
+      "https://www.openbeelden.nl/media/43281"
+    ],
+    "rights_urls": [
+      "https://creativecommons.org/licenses/by-sa/3.0/nl/"
+    ],
+    "api_or_method": "从馆方下载区选择标为 source 的 MPG，非播放器转码。",
+    "quality_and_types": "馆藏历史新闻片",
+    "commercial_modification_redistribution": "CC BY-SA 3.0 Netherlands，允许附条件商用、剪辑与再分发。发布改编作品需署名、链接原许可、标示改动并按相同许可分享。",
+    "limits": "许可按作品核对。本项原件无需付费或账户。",
+    "verified": "2026-11-29"
+  },
+  {
+    "site_name": "SoundBible",
+    "website": "https://soundbible.com/",
+    "search": "https://soundbible.com/tags-pouring.html",
+    "source_items": [
+      "https://soundbible.com/2115-Pouring-Drink.html"
+    ],
+    "rights_urls": [
+      "https://creativecommons.org/licenses/by/3.0/"
+    ],
+    "api_or_method": "使用作者条目提供的 WAV 下载按钮；保留完整 RIFF WAV。",
+    "quality_and_types": "作者录制的 WAV 音效",
+    "commercial_modification_redistribution": "CC BY 3.0，可商用、剪辑和再分发。署名并链接许可；修改时注明剪辑或电平调整。",
+    "limits": "许可按作品核对。本项原件无需付费或账户。",
+    "verified": "2026-11-29"
   }
 ]
