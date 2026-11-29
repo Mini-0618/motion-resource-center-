@@ -693,5 +693,21 @@
     "commercial_modification_redistribution": "CC BY 3.0，可商用、剪辑和再分发。署名并链接许可；修改时注明剪辑或电平调整。",
     "limits": "许可按作品核对。本项原件无需付费或账户。",
     "verified": "2026-11-29"
+  },
+  {
+    "site_name": "BigSoundBank",
+    "website": "https://bigsoundbank.com/",
+    "search": "https://bigsoundbank.com/search?q=pencil",
+    "source_items": [
+      "https://bigsoundbank.com/pencil-s0221.html"
+    ],
+    "rights_urls": [
+      "https://bigsoundbank.com/licenses.html"
+    ],
+    "api_or_method": "在作者页选择 WAV，经站方下载表单取得原格式，作品号 0221。",
+    "quality_and_types": "作者录制的 WAV 音效",
+    "commercial_modification_redistribution": "CC0 1.0；作者明确准许免费商用、剪辑和再分发，署名可选。",
+    "limits": "许可按作品核对。本项原件无需付费或账户。",
+    "verified": "2026-11-29"
   }
 ]
