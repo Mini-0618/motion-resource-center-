@@ -1,8 +1,8 @@
 {
-  "time_beijing": "2026-12-22T19:40:41+08:00",
+  "time_beijing": "2026-12-23T02:17:16+08:00",
   "target": 24,
   "new_candidates": 24,
-  "source_repositories_examined": 106,
+  "source_repositories_examined": 203,
   "errors": [],
   "candidates_without_verified_preview": 24,
   "source": "GitHub public repositories only"
